@@ -18,9 +18,9 @@
 
 <!-- What premises did people or AI agents rely on, including any they agreed to proceed on? What changes if those premises are wrong? -->
 
-## AI quick review
+## AI review
 
-<!-- One line per open finding, disagreement or skipped check, with its severity emoji. Then the exact marker line from spring_review_quick, on its own line. -->
+<!-- Say which review ran and on which commit, such as "Amp quick review of a1b2c3d." or "Amp full review of a1b2c3d." Then one line per open finding, disagreement or skipped check, with its severity emoji, and the review's "AI review (<tool>): <link> reviewed <head SHA>" line on its own line. Write "Not run yet." before a review. -->
 
 ## Rollout
 
